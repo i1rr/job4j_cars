@@ -1,6 +1,7 @@
 package com.carsales.model;
 
 import lombok.Data;
+import lombok.ToString;
 
 import javax.persistence.Entity;
 import javax.persistence.GeneratedValue;
@@ -17,5 +18,6 @@ public class User {
     @GeneratedValue(strategy = IDENTITY)
     private int id;
     private String login;
+    @ToString.Exclude
     private String password;
 }
